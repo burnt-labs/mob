@@ -131,3 +131,9 @@ Technical documentation should be:
 - Free of subjective assessments or enthusiasm
 - Structured with clear headings and code examples
 - Concise without redundant explanations
+
+## Learned rules
+
+<!-- tribunal:learned-rules:start -->
+- Keep shared agent instructions in root `AGENTS.md`; keep `CLAUDE.md` as the single line `@AGENTS.md` rather than duplicating instructions.
+<!-- tribunal:learned-rules:end -->
